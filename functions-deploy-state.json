@@ -1,0 +1,9 @@
+{
+  "projectId": "73320958",
+  "functions": {
+    "delete-account": {
+      "hasChanged": false,
+      "hash": "83865c959dd0175c010ee8a9ca79ad7c2e763c09f9c48956b37c7e195b2218f3"
+    }
+  }
+}
